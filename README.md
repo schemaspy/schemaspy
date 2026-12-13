@@ -167,6 +167,7 @@ For creating tutorials and guides for the community:
 * [SchemaSpy-HOWTO](https://gist.github.com/dpapathanasiou/c9c6236a410e9d018ae0) by @dpapathanasiou
 * [Simple database documentation with SchemaSpy](https://rieckpil.de/howto-simple-database-documentation-with-schemaspy/) by @rieckpil
 * [Use cases of data and Schemaspy: Database Management](https://juileetalele.medium.com/use-cases-of-data-and-schemaspy-database-management-6e4c43c383e2) by Juilee Talele
+* [Host an interactive SchemaSpy catalog for PostgreSQL](https://weeny.cloud/recipes/schemaspy) by Theo McCabe
 
 ## Scientific usage
 
